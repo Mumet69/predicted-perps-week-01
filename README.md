@@ -1,8 +1,8 @@
 # Perp Tide Momentum
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-predicted--perps--week--01-7c3aed)](https://make.fun/bounty/predicted-perps-week-01)
-[![last commit](https://img.shields.io/github/last-commit/Mumet69/predicted-perps-week-01)](https://github.com/Mumet69/predicted-perps-week-01/commits)
-[![license](https://img.shields.io/github/license/Mumet69/predicted-perps-week-01)](LICENSE)
+[![make.fun · predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/Mumet69/predicted-perps-week-01/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/Mumet69/predicted-perps-week-01/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
 
 Entry for the make.fun bounty **Race a live crypto perps bot on predicted.gg
 for a week**: https://make.fun/bounty/predicted-perps-week-01
